@@ -84,7 +84,7 @@ resource "aws_instance" "app" {
 
               # Create stress script
               echo '#!/bin/bash' > /home/ec2-user/stress_cpu.sh
-              echo 'stress --cpu 1 --timeout 300' >> /home/ec2-user/stress_cpu.sh
+              echo 'stress --cpu 2 --timeout 300' >> /home/ec2-user/stress_cpu.sh
               chmod +x /home/ec2-user/stress_cpu.sh
               EOF
 
